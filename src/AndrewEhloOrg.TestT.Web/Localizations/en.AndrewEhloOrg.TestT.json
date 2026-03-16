@@ -1,0 +1,24 @@
+{
+  "TestT": {
+    "blades": {
+      "hello-world": {
+        "title": "Hello world blade"
+      }
+    }
+  },
+  "permissions": {
+    "test-t:access": "Open TestT menu",
+    "test-t:create": "Create TestT related data",
+    "test-t:read": "View TestT related data",
+    "test-t:update": "Update TestT related data",
+    "test-t:delete": "Delete TestT related data"
+  },
+  "settings": {
+    "TestT": {
+      "Enabled": {
+        "title": "TestT Enabled",
+        "description": "TestT Enabled setting"
+      }
+    }
+  }
+}
